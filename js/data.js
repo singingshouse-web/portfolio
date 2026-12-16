@@ -332,8 +332,6 @@ const BRANDS = [
   },
   {
     id: "tdcc",
-    scope: "任職期間專案",
-    role: "網頁前端視覺設計",
     name: "臺灣集中保管結算所",
     nameEn: "TDCC OFFICIAL WEBSITE",
     category: "網頁與介面",
