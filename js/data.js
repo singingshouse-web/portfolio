@@ -278,6 +278,11 @@ const BRANDS = [
         images: ["./images/megabank_p6_02.webp", "./images/megabank_p6_01.webp"]
       },
       {
+        name: "全站 icon 設計",
+        note: "網路銀行與兆豐全球版官方網站共用同一套 template，由我微調延伸；在這套樣板上，同時建置全站的 icon，用統一的線條粗細與單色處理，讓各功能頁面的圖示語言一致。以下為部分範例。",
+        images: ["./images/megabank_icons.svg"]
+      },
+      {
         name: "未來理財 2.0 活動網站",
         note: "以吉祥物 Bee 與大字級折扣數字為主軸，把各項基金優惠整理成好讀的分區，申購教學則用彈出視窗一步步帶過；專區裡的五個動態角色，包含 Bee 的各種造型與幸運轉盤，替各個專區帶出不同的氣氛。從視覺設計、動態效果到與後端工程師溝通，由我獨立完成。",
         cols: 5,
@@ -321,11 +326,6 @@ const BRANDS = [
         note: "出國結匯的線上申購流程，負責前端介面設計。首頁用四個重點圖示說明服務特色，申購、確認到交易結果以步驟條串起來，讓使用者隨時知道自己在流程的哪一步。",
         cols: 2,
         images: ["./images/megabank_p5_01.webp", "./images/megabank_p5_02.webp"]
-      },
-      {
-        name: "全站 icon 設計",
-        note: "兆豐全球版官方網站與網路銀行共用同一套 template，由我微調延伸；同時建置全站的 icon，用統一的線條粗細與單色處理，讓各功能的圖示語言一致。以下為部分範例。",
-        images: ["./images/megabank_icons.svg"]
       }
     ],
     also: ""
