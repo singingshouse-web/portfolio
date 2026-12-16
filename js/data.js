@@ -331,6 +331,33 @@ const BRANDS = [
     also: ""
   },
   {
+    id: "tdcc",
+    scope: "任職期間專案",
+    role: "網頁前端視覺設計",
+    name: "臺灣集中保管結算所",
+    nameEn: "TDCC OFFICIAL WEBSITE",
+    category: "網頁與介面",
+    tags: ["官方網站", "響應式設計", "前端視覺"],
+    card: "./images/tdcc_card.webp",
+    hero: "./images/tdcc_hero.webp",
+    intro:
+      "臺灣集中保管結算所官方網站的前端視覺設計。首頁以橫幅與四個入口色塊帶出線上平台、下載專區、法律規章與 E-Training，桌機、平板與手機三種版面都有設計。",
+    projects: [
+      {
+        name: "官方網站 響應式版面",
+        note: "從桌機的完整版面，到平板與手機收合後的版型，維持同一套色塊入口與藍綠色系。首頁、業務介紹與下載專區等內頁，在不同尺寸下都以一致的元件呈現。",
+        cols: 2,
+        images: [
+          "./images/tdcc_p1_01.webp",
+          "./images/tdcc_p1_02.webp",
+          "./images/tdcc_p1_03.webp",
+          "./images/tdcc_p1_04.webp"
+        ]
+      }
+    ],
+    also: ""
+  },
+  {
     id: "lp",
     scope: "任職期間專案",
     role: "網頁前端視覺設計",
