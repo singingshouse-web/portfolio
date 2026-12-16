@@ -295,11 +295,13 @@ const BRANDS = [
       },
       {
         name: "「財富許願池」活動網站",
-        note: "同樣是兆豐的理財活動網站，但這一檔以「許願」為主題：首頁以發光的金錢符號為視覺核心，帶出尊榮特享、基金優惠＋、Q&A 三個入口；內頁用願望清單的情境，搭配彈出視窗說明基金優惠。",
+        note: "同樣是兆豐的理財活動網站，但這一檔以「許願」為主題：首頁以發光的金錢符號為視覺核心，帶出尊榮特享、基金優惠＋、Q&A 三個入口；內頁用願望清單的情境，搭配彈出視窗說明基金優惠，手機版也一併設計。",
         cols: 2,
         images: [
-          "./images/megabank_wish_01.webp",
-          "./images/megabank_wish_02.webp"
+          "./images/megabank_wish_01.webp?v=2",
+          "./images/megabank_wish_02.webp?v=2",
+          "./images/megabank_wish_03.webp",
+          "./images/megabank_wish_04.webp"
         ]
       },
       {
