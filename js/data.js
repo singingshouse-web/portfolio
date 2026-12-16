@@ -337,7 +337,7 @@ const BRANDS = [
     category: "網頁與介面",
     tags: ["官方網站", "響應式設計", "前端視覺"],
     card: "./images/tdcc_card.webp",
-    hero: "./images/tdcc_hero.webp",
+    hero: "./images/tdcc_hero.webp?v=2",
     intro:
       "臺灣集中保管結算所官方網站的前端視覺設計。首頁以橫幅與四個入口色塊帶出線上平台、下載專區、法律規章與 E-Training，桌機、平板與手機三種版面都有設計。",
     projects: [
